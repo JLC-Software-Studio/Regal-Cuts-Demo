@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Regal Cuts: demostración de una web de barbería y de un flujo simulado de citas. No acepta reservas reales.">
+  <title>Regal Cuts · Demo de barbería</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="container">
+      <nav aria-label="Navegación principal">
+        <a href="#inicio" class="logo"><span aria-hidden="true">✂</span> Regal Cuts</a>
+        <button type="button" class="mobile-menu-btn" aria-label="Menú" aria-expanded="false" aria-controls="nav-links">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#reserva">Simulador</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#proyecto">El proyecto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section id="inicio" class="hero">
+      <div class="hero-content container">
+        <span class="demo-badge">DEMO DE PORTFOLIO</span>
+        <h1>Barbería de estilo clásico</h1>
+        <p>Un concepto de barbería que combina el ritual de la toalla caliente con un diseño contemporáneo.</p>
+        <a href="#reserva" class="btn">Probar una cita</a>
+        <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
+      </div>
+    </section>
+    <section id="servicios">
+      <div class="container">
+        <div class="section-title">
+          <h2>Carta de servicios</h2>
+          <p>Ejemplos de servicios, precios y duraciones. No son ofertas comerciales.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <img src="illustrations/corte.svg" alt="" loading="lazy" decoding="async">
+            <div class="service-content">
+              <h3>Corte clásico</h3>
+              <p>Corte y peinado de acabado natural.</p>
+              <div class="service-meta"><span class="service-price">35 €</span><span class="service-duration">45 min</span></div>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="illustrations/barba.svg" alt="" loading="lazy" decoding="async">
+            <div class="service-content">
+              <h3>Arreglo de barba</h3>
+              <p>Perfilado, recorte y cuidado con aceite.</p>
+              <div class="service-meta"><span class="service-price">25 €</span><span class="service-duration">30 min</span></div>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="illustrations/afeitado.svg" alt="" loading="lazy" decoding="async">
+            <div class="service-content">
+              <h3>Afeitado con toalla caliente</h3>
+              <p>Afeitado clásico acompañado de toallas calientes.</p>
+              <div class="service-meta"><span class="service-price">45 €</span><span class="service-duration">60 min</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="reserva" class="booking-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Simulador de citas</h2>
+          <p>Prueba el flujo sin reservar ni compartir datos personales.</p>
+        </div>
+        <div class="booking-form">
+          <p class="notice" id="booking-note"><strong>Solo demostración.</strong> Servicios, puestos y horas de ejemplo. Nada se envía ni se guarda.</p>
+          <div class="form-group">
+            <label for="service">Servicio</label>
+            <select id="service">
+              <option value="">Elige un servicio</option>
+              <option value="corte">Corte clásico · 35 €</option>
+              <option value="barba">Arreglo de barba · 25 €</option>
+              <option value="afeitado">Afeitado con toalla caliente · 45 €</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="chair">Puesto de ejemplo</label>
+            <select id="chair">
+              <option value="">Elige un puesto</option>
+              <option value="1">Puesto 1</option>
+              <option value="2">Puesto 2</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="date">Fecha de ejemplo</label>
+            <input id="date" type="date">
+          </div>
+          <div class="form-group">
+            <p id="hours-label">Horas de ejemplo</p>
+            <div class="time-slots" role="group" aria-labelledby="hours-label">
+              <button type="button" class="time-slot" aria-pressed="false">09:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">11:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">13:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">16:00</button>
+            </div>
+          </div>
+          <button type="button" class="btn" id="simulate" aria-describedby="booking-note">Simular cita</button>
+          <p id="booking-status" role="status" aria-atomic="true"></p>
+          <noscript><p>El simulador necesita JavaScript. No se puede reservar desde esta página.</p></noscript>
+        </div>
+      </div>
+    </section>
+    <section id="galeria">
+      <div class="container">
+        <div class="section-title">
+          <h2>Galería de referencia</h2>
+          <p>Ilustraciones del concepto; no representan clientes, personal ni un local real.</p>
+        </div>
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item" aria-label="Ampliar ilustración: corte de pelo">
+            <img src="illustrations/corte.svg" alt="Tijeras de corte sobre fondo dorado" loading="lazy" decoding="async">
+            <span class="gallery-overlay" aria-hidden="true">Ampliar</span>
+          </button>
+          <button type="button" class="gallery-item" aria-label="Ampliar ilustración: cuidado personal">
+            <img src="illustrations/barba.svg" alt="Peine de barbería sobre fondo dorado" loading="lazy" decoding="async">
+            <span class="gallery-overlay" aria-hidden="true">Ampliar</span>
+          </button>
+          <button type="button" class="gallery-item" aria-label="Ampliar ilustración: barbería clásica">
+            <img src="illustrations/afeitado.svg" alt="Navaja clásica de afeitar sobre fondo dorado" loading="lazy" decoding="async">
+            <span class="gallery-overlay" aria-hidden="true">Ampliar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="proyecto">
+      <div class="container">
+        <div class="section-title">
+          <h2>Sobre la demo</h2>
+          <p>Un diseño adaptable con carta de servicios, galería y un simulador de cita.</p>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>El concepto</h3>
+            <p>La paleta oscura y los detalles dorados enmarcan una carta sencilla. El flujo permite elegir un servicio y una hora sin tener que introducir un nombre, correo o teléfono.</p>
+            <p>Esta versión es exclusivamente estática. No está conectada a Odoo, a una agenda real ni a un negocio.</p>
+          </div>
+          <div class="about-image"><img src="illustrations/afeitado.svg" alt="" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container copyright">
+      <p>Regal Cuts · Demostración web de <a href="https://github.com/JLC-Software-Studio">JLC Software Studio</a>.</p>
+    </div>
+  </footer>
+  <dialog id="gallery-dialog" aria-label="Ilustración ampliada">
+    <button type="button" class="btn" id="close-gallery">Cerrar</button>
+  </dialog>
+</body>
+</html>

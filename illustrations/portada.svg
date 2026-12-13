@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800">
+  <defs>
+    <radialGradient id="room"><stop stop-color="#744928"/><stop offset="1" stop-color="#211815"/></radialGradient>
+    <pattern id="wall" width="60" height="172" patternUnits="userSpaceOnUse"><path d="M1 0v172m28 0V0m30 0v172" stroke="#9e6843" stroke-opacity=".28"/></pattern>
+    <pattern id="stripes" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0h30v30H0z" fill="#e1c49b"/><path d="M0 0h14v30H0z" fill="#8b302f"/></pattern>
+  </defs>
+  <path fill="url(#room)" d="M0 0h1440v800H0z"/><path fill="url(#wall)" d="M0 0h1440v560H0z"/>
+  <path d="M0 553h1440v247H0z" fill="#36251c"/><path d="M0 551h1440m-1420 72h1400m-1400 70h1380m-1355 83h1335M100 800l520-245m-252 245 290-245m-89 245 119-245m561 245-463-245m237 245-205-245m-105 245 23-245" stroke="#946444" stroke-opacity=".45" stroke-width="3"/>
+  <g stroke="#c78b4e" stroke-width="6" fill="#342521">
+    <path d="M145 478V202a126 126 0 0 1 252 0v276z"/><path d="M594 478V202a126 126 0 0 1 252 0v276z"/><path d="M1043 478V202a126 126 0 0 1 252 0v276z"/>
+  </g>
+  <g fill="#4f3d37">
+    <path d="M160 465V202a111 111 0 0 1 222 0v263z"/><path d="M609 465V202a111 111 0 0 1 222 0v263z"/><path d="M1058 465V202a111 111 0 0 1 222 0v263z"/>
+  </g>
+  <g stroke="#e9b276" stroke-width="5" stroke-opacity=".24"><path d="m188 264 113-143m-113 204 155-187m294 126 113-143m-113 204 155-187m294 126 113-143m-113 204 155-187"/></g>
+  <g stroke="#67472f" stroke-width="6" fill="#251a18"><path d="M113 491h315v40H113z"/><path d="M563 491h315v40H563z"/><path d="M1013 491h315v40h-315z"/></g>
+  <g transform="translate(239 474)" fill="#733d31" stroke="#cc9861" stroke-width="5"><path d="M-25 4Q-25-38 34-39t61 43l-9 83H-12z"/><path d="M-39 97h146l-12 42H-26z"/><path d="M24 137h32v66H24z"/><path d="M-16 208q0-23 56-23t56 23z"/></g>
+  <g transform="translate(1138 474)" fill="#6a362d" stroke="#cc9861" stroke-width="5"><path d="M-25 4Q-25-38 34-39t61 43l-9 83H-12z"/><path d="M-39 97h146l-12 42H-26z"/><path d="M24 137h32v66H24z"/><path d="M-16 208q0-23 56-23t56 23z"/></g>
+  <rect x="484" y="144" width="36" height="142" rx="14" fill="url(#stripes)" stroke="#ca965d" stroke-width="5"/>
+  <rect x="920" y="144" width="36" height="142" rx="14" fill="url(#stripes)" stroke="#ca965d" stroke-width="5"/>
+</svg>

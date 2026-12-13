@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580">
+  <defs>
+    <linearGradient id="warm" x2="1" y2="1"><stop stop-color="#211716"/><stop offset="1" stop-color="#5a3820"/></linearGradient>
+    <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#fbdd91"/><stop offset="1" stop-color="#97704a"/></linearGradient>
+    <pattern id="wall" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M0 64V0h64" fill="none" stroke="#ad8051" stroke-opacity=".16"/></pattern>
+  </defs>
+  <path fill="url(#warm)" d="M0 0h900v580H0z"/><path fill="url(#wall)" d="M0 0h900v580H0z"/>
+  <circle cx="450" cy="290" r="205" fill="#1e1713" stroke="#bd894c" stroke-width="4"/>
+  <circle cx="450" cy="290" r="190" fill="none" stroke="#bd894c" stroke-opacity=".4"/>
+  <g fill="none" stroke="url(#metal)" stroke-linecap="round" stroke-linejoin="round" stroke-width="17">
+    <circle cx="361" cy="356" r="46"/><circle cx="405" cy="415" r="46"/>
+    <path d="m392 330 163-142c11 29 0 62-25 79l-107 74m15 43 152-142c16-16 30-41 19-64l-97 87"/>
+    <circle cx="472" cy="304" r="5"/>
+  </g>
+  <path d="M95 290h99m512 0h99M130 308h48m544 0h48" stroke="#c49159" stroke-opacity=".62" stroke-width="2"/>
+</svg>
